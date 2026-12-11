@@ -1,0 +1,7 @@
+streamlit
+sherlock-project
+python-whois
+dnspython
+phonenumbers
+Pillow
+requests
