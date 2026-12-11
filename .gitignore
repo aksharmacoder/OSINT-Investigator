@@ -1,0 +1,9 @@
+# Ignore all investigation outputs and sensitive files
+cases/
+*.csv
+*.json
+*.log
+*.txt
+!requirements.txt
+.env
+__pycache__/
