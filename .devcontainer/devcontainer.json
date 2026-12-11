@@ -1,0 +1,12 @@
+{
+  "name": "OSINT Investigator GUI VM",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "postCreateCommand": "pip install --no-cache-dir -r requirements.txt && mkdir -p cases",
+  "forwardPorts": [8501],
+  "portsAttributes": {
+    "8501": {
+      "label": "OSINT Investigator GUI",
+      "onAutoForward": "openBrowser"
+    }
+  }
+}
